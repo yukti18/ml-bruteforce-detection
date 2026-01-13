@@ -1,0 +1,6 @@
+timestamp,username,source_ip,status
+2026-01-13 15:31:29,kali,::1,SUCCESS
+2026-01-13 15:34:10,kali,::1,FAIL
+2026-01-13 15:34:20,kali,::1,FAIL
+2026-01-13 15:34:28,kali,::1,FAIL
+2026-01-13 15:34:35,kali,::1,SUCCESS

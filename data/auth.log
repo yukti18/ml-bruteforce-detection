@@ -1,0 +1,383 @@
+Jan 13 15:29:34 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 13 15:29:34 kali sshd[32602]: Server listening on 0.0.0.0 port 22.
+Jan 13 15:29:34 kali sshd[32602]: Server listening on :: port 22.
+Jan 13 15:29:34 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 13 15:31:29 kali sshd-session[33466]: Accepted password for kali from ::1 port 55392 ssh2
+Jan 13 15:31:29 kali sshd-session[33466]: pam_unix(sshd:session): session opened for user kali(uid=1000) by kali(uid=0)
+Jan 13 15:34:08 kali sshd-session[34840]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 15:34:08 kali sshd-session[34840]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 15:34:08 kali sshd-session[34840]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 15:34:08 kali sshd-session[34840]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 15:34:08 kali sshd-session[34840]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 15:34:10 kali sshd-session[34840]: Failed password for kali from ::1 port 57852 ssh2
+Jan 13 15:34:18 kali sshd-session[34840]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 15:34:18 kali sshd-session[34840]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 15:34:18 kali sshd-session[34840]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 15:34:18 kali sshd-session[34840]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 15:34:20 kali sshd-session[34840]: Failed password for kali from ::1 port 57852 ssh2
+Jan 13 15:34:26 kali sshd-session[34840]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 15:34:26 kali sshd-session[34840]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 15:34:26 kali sshd-session[34840]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 15:34:26 kali sshd-session[34840]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 15:34:28 kali sshd-session[34840]: Failed password for kali from ::1 port 57852 ssh2
+Jan 13 15:34:28 kali sshd-session[34840]: Connection closed by authenticating user kali ::1 port 57852 [preauth]
+Jan 13 15:34:28 kali sshd-session[34840]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 15:34:35 kali sshd-session[35119]: Accepted password for kali from ::1 port 59084 ssh2
+Jan 13 15:34:35 kali sshd-session[35119]: pam_unix(sshd:session): session opened for user kali(uid=1000) by kali(uid=0)
+Jan 13 16:33:21 kali sshd-session[59253]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:33:21 kali sshd-session[59253]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:33:21 kali sshd-session[59253]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:33:21 kali sshd-session[59253]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:33:21 kali sshd-session[59253]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:33:23 kali sshd-session[59253]: Failed password for kali from ::1 port 42176 ssh2
+Jan 13 16:33:34 kali sshd-session[59253]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:33:34 kali sshd-session[59253]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:33:34 kali sshd-session[59253]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:33:34 kali sshd-session[59253]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:33:37 kali sshd-session[59253]: Failed password for kali from ::1 port 42176 ssh2
+Jan 13 16:34:02 kali sshd-session[59253]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:34:02 kali sshd-session[59253]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:34:02 kali sshd-session[59253]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:34:02 kali sshd-session[59253]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:34:04 kali sshd-session[59253]: Failed password for kali from ::1 port 42176 ssh2
+Jan 13 16:34:06 kali sshd-session[59253]: Connection closed by authenticating user kali ::1 port 42176 [preauth]
+Jan 13 16:34:06 kali sshd-session[59253]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:34:09 kali sshd-session[59664]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:34:09 kali sshd-session[59664]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:34:09 kali sshd-session[59664]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:34:09 kali sshd-session[59664]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:34:09 kali sshd-session[59664]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:34:11 kali sshd-session[59664]: Failed password for kali from ::1 port 32962 ssh2
+Jan 13 16:34:20 kali sshd-session[59664]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:34:20 kali sshd-session[59664]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:34:20 kali sshd-session[59664]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:34:20 kali sshd-session[59664]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:34:22 kali sshd-session[59664]: Failed password for kali from ::1 port 32962 ssh2
+Jan 13 16:34:32 kali sshd-session[59664]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:34:32 kali sshd-session[59664]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:34:32 kali sshd-session[59664]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:34:32 kali sshd-session[59664]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:34:34 kali sshd-session[59664]: Failed password for kali from ::1 port 32962 ssh2
+Jan 13 16:34:34 kali sshd-session[59664]: Connection closed by authenticating user kali ::1 port 32962 [preauth]
+Jan 13 16:34:34 kali sshd-session[59664]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:34:37 kali sshd-session[59901]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:34:37 kali sshd-session[59901]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:34:37 kali sshd-session[59901]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:34:37 kali sshd-session[59901]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:34:37 kali sshd-session[59901]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:34:39 kali sshd-session[59901]: Failed password for kali from ::1 port 50478 ssh2
+Jan 13 16:34:47 kali sshd-session[59901]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:34:47 kali sshd-session[59901]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:34:47 kali sshd-session[59901]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:34:47 kali sshd-session[59901]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:34:49 kali sshd-session[59901]: Failed password for kali from ::1 port 50478 ssh2
+Jan 13 16:34:53 kali sshd-session[59901]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:34:53 kali sshd-session[59901]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:34:53 kali sshd-session[59901]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:34:53 kali sshd-session[59901]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:34:55 kali sshd-session[59901]: Failed password for kali from ::1 port 50478 ssh2
+Jan 13 16:34:56 kali sshd-session[59901]: Connection closed by authenticating user kali ::1 port 50478 [preauth]
+Jan 13 16:34:56 kali sshd-session[59901]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:35:01 kali sshd-session[60076]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:35:01 kali sshd-session[60076]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:35:01 kali sshd-session[60076]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:35:01 kali sshd-session[60076]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:35:01 kali sshd-session[60076]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:35:02 kali sshd-session[60076]: Failed password for kali from ::1 port 33470 ssh2
+Jan 13 16:35:05 kali sshd-session[60076]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:35:05 kali sshd-session[60076]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:35:05 kali sshd-session[60076]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:35:05 kali sshd-session[60076]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:35:07 kali sshd-session[60076]: Failed password for kali from ::1 port 33470 ssh2
+Jan 13 16:35:36 kali sshd-session[60076]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:35:36 kali sshd-session[60076]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:35:36 kali sshd-session[60076]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:35:36 kali sshd-session[60076]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:35:38 kali sshd-session[60076]: Failed password for kali from ::1 port 33470 ssh2
+Jan 13 16:35:38 kali sshd-session[60076]: Connection closed by authenticating user kali ::1 port 33470 [preauth]
+Jan 13 16:35:38 kali sshd-session[60076]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:36:21 kali sshd-session[60431]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:36:21 kali sshd-session[60431]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:36:21 kali sshd-session[60431]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:36:21 kali sshd-session[60431]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:36:21 kali sshd-session[60431]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:36:22 kali sshd-session[60431]: Failed password for kali from ::1 port 36964 ssh2
+Jan 13 16:36:26 kali sshd-session[60431]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:36:26 kali sshd-session[60431]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:36:26 kali sshd-session[60431]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:36:26 kali sshd-session[60431]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:36:28 kali sshd-session[60431]: Failed password for kali from ::1 port 36964 ssh2
+Jan 13 16:36:34 kali sshd-session[60431]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:36:34 kali sshd-session[60431]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:36:34 kali sshd-session[60431]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:36:34 kali sshd-session[60431]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:36:36 kali sshd-session[60431]: Failed password for kali from ::1 port 36964 ssh2
+Jan 13 16:36:37 kali sshd-session[60431]: Connection closed by authenticating user kali ::1 port 36964 [preauth]
+Jan 13 16:36:37 kali sshd-session[60431]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:36:40 kali sshd-session[60916]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:36:40 kali sshd-session[60916]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:36:40 kali sshd-session[60916]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:36:40 kali sshd-session[60916]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:36:40 kali sshd-session[60916]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:36:42 kali sshd-session[60916]: Failed password for kali from ::1 port 44302 ssh2
+Jan 13 16:36:47 kali sshd-session[60916]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:36:47 kali sshd-session[60916]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:36:47 kali sshd-session[60916]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:36:47 kali sshd-session[60916]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:36:49 kali sshd-session[60916]: Failed password for kali from ::1 port 44302 ssh2
+Jan 13 16:36:56 kali sshd-session[60916]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:36:56 kali sshd-session[60916]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:36:56 kali sshd-session[60916]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:36:56 kali sshd-session[60916]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:36:57 kali sshd-session[60916]: Failed password for kali from ::1 port 44302 ssh2
+Jan 13 16:36:58 kali sshd-session[60916]: Connection closed by authenticating user kali ::1 port 44302 [preauth]
+Jan 13 16:36:58 kali sshd-session[60916]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:37:05 kali sshd-session[61092]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:37:05 kali sshd-session[61092]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:37:05 kali sshd-session[61092]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:37:05 kali sshd-session[61092]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:37:05 kali sshd-session[61092]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:37:06 kali sshd-session[61092]: Failed password for kali from ::1 port 52374 ssh2
+Jan 13 16:37:18 kali sshd-session[61092]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:37:18 kali sshd-session[61092]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:37:18 kali sshd-session[61092]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:37:18 kali sshd-session[61092]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:37:21 kali sshd-session[61092]: Failed password for kali from ::1 port 52374 ssh2
+Jan 13 16:37:36 kali sshd-session[61092]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:37:36 kali sshd-session[61092]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:37:36 kali sshd-session[61092]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:37:36 kali sshd-session[61092]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:37:38 kali sshd-session[61092]: Failed password for kali from ::1 port 52374 ssh2
+Jan 13 16:37:38 kali sshd-session[61092]: Connection closed by authenticating user kali ::1 port 52374 [preauth]
+Jan 13 16:37:38 kali sshd-session[61092]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:39:39 kali sshd[32602]: Timeout before authentication for connection from ::1 to ::1, pid = 61426
+Jan 13 16:41:08 kali sshd-session[63158]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:41:08 kali sshd-session[63158]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:41:08 kali sshd-session[63158]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:41:08 kali sshd-session[63158]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:41:08 kali sshd-session[63158]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:41:10 kali sshd-session[63158]: Failed password for kali from ::1 port 51536 ssh2
+Jan 13 16:41:23 kali sshd-session[63158]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:41:23 kali sshd-session[63158]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:41:23 kali sshd-session[63158]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:41:23 kali sshd-session[63158]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:41:25 kali sshd-session[63158]: Failed password for kali from ::1 port 51536 ssh2
+Jan 13 16:41:44 kali sshd-session[63158]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:41:44 kali sshd-session[63158]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:41:44 kali sshd-session[63158]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:41:44 kali sshd-session[63158]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:41:45 kali sshd-session[63158]: Failed password for kali from ::1 port 51536 ssh2
+Jan 13 16:41:46 kali sshd-session[63158]: Connection closed by authenticating user kali ::1 port 51536 [preauth]
+Jan 13 16:41:46 kali sshd-session[63158]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:41:50 kali sshd-session[63508]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:41:50 kali sshd-session[63508]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:41:50 kali sshd-session[63508]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:41:50 kali sshd-session[63508]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:41:50 kali sshd-session[63508]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:41:52 kali sshd-session[63508]: Failed password for kali from ::1 port 59828 ssh2
+Jan 13 16:41:54 kali sshd-session[63508]: Accepted password for kali from ::1 port 59828 ssh2
+Jan 13 16:41:54 kali sshd-session[63508]: pam_unix(sshd:session): session opened for user kali(uid=1000) by kali(uid=0)
+Jan 13 16:43:59 kali sshd-session[64652]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:43:59 kali sshd-session[64652]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:43:59 kali sshd-session[64652]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:43:59 kali sshd-session[64652]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:43:59 kali sshd-session[64652]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:44:00 kali sshd-session[64652]: Failed password for kali from ::1 port 57712 ssh2
+Jan 13 16:44:04 kali sshd-session[64652]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:44:04 kali sshd-session[64652]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:44:04 kali sshd-session[64652]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:44:04 kali sshd-session[64652]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:44:05 kali sshd-session[64652]: Failed password for kali from ::1 port 57712 ssh2
+Jan 13 16:44:08 kali sshd-session[64652]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:44:08 kali sshd-session[64652]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:44:08 kali sshd-session[64652]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:44:08 kali sshd-session[64652]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:44:10 kali sshd-session[64652]: Failed password for kali from ::1 port 57712 ssh2
+Jan 13 16:44:10 kali sshd-session[64652]: Connection closed by authenticating user kali ::1 port 57712 [preauth]
+Jan 13 16:44:10 kali sshd-session[64652]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:44:12 kali sshd-session[64782]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:44:12 kali sshd-session[64782]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:44:12 kali sshd-session[64782]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:44:12 kali sshd-session[64782]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:44:12 kali sshd-session[64782]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:44:15 kali sshd-session[64782]: Failed password for kali from ::1 port 34656 ssh2
+Jan 13 16:44:18 kali sshd-session[64782]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:44:18 kali sshd-session[64782]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:44:18 kali sshd-session[64782]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:44:18 kali sshd-session[64782]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:44:20 kali sshd-session[64782]: Failed password for kali from ::1 port 34656 ssh2
+Jan 13 16:44:26 kali sshd-session[64782]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:44:26 kali sshd-session[64782]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:44:26 kali sshd-session[64782]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:44:26 kali sshd-session[64782]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:44:28 kali sshd-session[64782]: Failed password for kali from ::1 port 34656 ssh2
+Jan 13 16:44:28 kali sshd-session[64782]: Connection closed by authenticating user kali ::1 port 34656 [preauth]
+Jan 13 16:44:28 kali sshd-session[64782]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:46:29 kali sshd[32602]: Timeout before authentication for connection from ::1 to ::1, pid = 64935
+Jan 13 16:51:51 kali sshd-session[66896]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:51:51 kali sshd-session[66896]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:51:51 kali sshd-session[66896]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:51:51 kali sshd-session[66896]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:51:51 kali sshd-session[66896]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:51:53 kali sshd-session[66896]: Failed password for kali from ::1 port 46540 ssh2
+Jan 13 16:51:57 kali sshd-session[66896]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:51:57 kali sshd-session[66896]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:51:57 kali sshd-session[66896]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:51:57 kali sshd-session[66896]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:51:59 kali sshd-session[66896]: Failed password for kali from ::1 port 46540 ssh2
+Jan 13 16:52:02 kali unix_chkpwd[67006]: password check failed for user (kali)
+Jan 13 16:52:02 kali sshd-session[66896]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:02 kali sshd-session[66896]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:02 kali sshd-session[66896]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:02 kali sshd-session[66896]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:04 kali sshd-session[66896]: Failed password for kali from ::1 port 46540 ssh2
+Jan 13 16:52:05 kali sshd-session[66896]: Connection closed by authenticating user kali ::1 port 46540 [preauth]
+Jan 13 16:52:05 kali sshd-session[66896]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:07 kali sshd-session[67024]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:07 kali sshd-session[67024]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:07 kali sshd-session[67024]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:07 kali sshd-session[67024]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:07 kali sshd-session[67024]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:09 kali sshd-session[67024]: Failed password for kali from ::1 port 58572 ssh2
+Jan 13 16:52:11 kali sshd-session[67024]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:11 kali sshd-session[67024]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:11 kali sshd-session[67024]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:11 kali sshd-session[67024]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:13 kali sshd-session[67024]: Failed password for kali from ::1 port 58572 ssh2
+Jan 13 16:52:16 kali sshd-session[67024]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:16 kali sshd-session[67024]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:16 kali sshd-session[67024]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:16 kali sshd-session[67024]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:18 kali sshd-session[67024]: Failed password for kali from ::1 port 58572 ssh2
+Jan 13 16:52:18 kali sshd-session[67024]: Connection closed by authenticating user kali ::1 port 58572 [preauth]
+Jan 13 16:52:18 kali sshd-session[67024]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:20 kali sshd-session[67144]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:20 kali sshd-session[67144]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:20 kali sshd-session[67144]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:20 kali sshd-session[67144]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:20 kali sshd-session[67144]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:22 kali sshd-session[67144]: Failed password for kali from ::1 port 51274 ssh2
+Jan 13 16:52:27 kali sshd-session[67144]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:27 kali sshd-session[67144]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:27 kali sshd-session[67144]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:27 kali sshd-session[67144]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:29 kali sshd-session[67144]: Failed password for kali from ::1 port 51274 ssh2
+Jan 13 16:52:30 kali sshd-session[67144]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:30 kali sshd-session[67144]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:30 kali sshd-session[67144]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:30 kali sshd-session[67144]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:32 kali sshd-session[67144]: Failed password for kali from ::1 port 51274 ssh2
+Jan 13 16:52:33 kali sshd-session[67144]: Connection closed by authenticating user kali ::1 port 51274 [preauth]
+Jan 13 16:52:33 kali sshd-session[67144]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:35 kali sshd-session[67262]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:35 kali sshd-session[67262]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:35 kali sshd-session[67262]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:35 kali sshd-session[67262]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:35 kali sshd-session[67262]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:37 kali sshd-session[67262]: Failed password for kali from ::1 port 52934 ssh2
+Jan 13 16:52:39 kali unix_chkpwd[67316]: password check failed for user (kali)
+Jan 13 16:52:39 kali sshd-session[67262]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:39 kali sshd-session[67262]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:39 kali sshd-session[67262]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:39 kali sshd-session[67262]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:41 kali sshd-session[67262]: Failed password for kali from ::1 port 52934 ssh2
+Jan 13 16:52:44 kali sshd-session[67262]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:44 kali sshd-session[67262]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:44 kali sshd-session[67262]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:44 kali sshd-session[67262]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:46 kali sshd-session[67262]: Failed password for kali from ::1 port 52934 ssh2
+Jan 13 16:52:46 kali sshd-session[67262]: Connection closed by authenticating user kali ::1 port 52934 [preauth]
+Jan 13 16:52:46 kali sshd-session[67262]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:49 kali sshd-session[67377]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:52:49 kali sshd-session[67377]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:49 kali sshd-session[67377]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:49 kali sshd-session[67377]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:49 kali sshd-session[67377]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:51 kali sshd-session[67377]: Failed password for kali from ::1 port 33568 ssh2
+Jan 13 16:52:55 kali sshd-session[67377]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:52:55 kali sshd-session[67377]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:52:55 kali sshd-session[67377]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:52:55 kali sshd-session[67377]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:52:57 kali sshd-session[67377]: Failed password for kali from ::1 port 33568 ssh2
+Jan 13 16:53:00 kali sshd-session[67377]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:00 kali sshd-session[67377]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:00 kali sshd-session[67377]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:00 kali sshd-session[67377]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:02 kali sshd-session[67377]: Failed password for kali from ::1 port 33568 ssh2
+Jan 13 16:53:02 kali sshd-session[67377]: Connection closed by authenticating user kali ::1 port 33568 [preauth]
+Jan 13 16:53:02 kali sshd-session[67377]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:04 kali sshd-session[67514]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:04 kali sshd-session[67514]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:04 kali sshd-session[67514]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:04 kali sshd-session[67514]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:04 kali sshd-session[67514]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:06 kali sshd-session[67514]: Failed password for kali from ::1 port 47496 ssh2
+Jan 13 16:53:08 kali sshd-session[67514]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:08 kali sshd-session[67514]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:08 kali sshd-session[67514]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:08 kali sshd-session[67514]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:10 kali sshd-session[67514]: Failed password for kali from ::1 port 47496 ssh2
+Jan 13 16:53:12 kali sshd-session[67514]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:12 kali sshd-session[67514]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:12 kali sshd-session[67514]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:12 kali sshd-session[67514]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:14 kali sshd-session[67514]: Failed password for kali from ::1 port 47496 ssh2
+Jan 13 16:53:14 kali sshd-session[67514]: Connection closed by authenticating user kali ::1 port 47496 [preauth]
+Jan 13 16:53:14 kali sshd-session[67514]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:17 kali sshd-session[67618]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:17 kali sshd-session[67618]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:17 kali sshd-session[67618]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:17 kali sshd-session[67618]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:17 kali sshd-session[67618]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:18 kali sshd-session[67618]: Failed password for kali from ::1 port 45006 ssh2
+Jan 13 16:53:20 kali sshd-session[67618]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:20 kali sshd-session[67618]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:20 kali sshd-session[67618]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:20 kali sshd-session[67618]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:22 kali sshd-session[67618]: Failed password for kali from ::1 port 45006 ssh2
+Jan 13 16:53:24 kali sshd-session[67618]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:24 kali sshd-session[67618]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:24 kali sshd-session[67618]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:24 kali sshd-session[67618]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:26 kali sshd-session[67618]: Failed password for kali from ::1 port 45006 ssh2
+Jan 13 16:53:26 kali sshd-session[67618]: Connection closed by authenticating user kali ::1 port 45006 [preauth]
+Jan 13 16:53:26 kali sshd-session[67618]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:27 kali sshd-session[67719]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:27 kali sshd-session[67719]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:27 kali sshd-session[67719]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:27 kali sshd-session[67719]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:27 kali sshd-session[67719]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:30 kali sshd-session[67719]: Failed password for kali from ::1 port 43792 ssh2
+Jan 13 16:53:36 kali sshd-session[67719]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:36 kali sshd-session[67719]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:36 kali sshd-session[67719]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:36 kali sshd-session[67719]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:38 kali sshd-session[67719]: Failed password for kali from ::1 port 43792 ssh2
+Jan 13 16:53:40 kali unix_chkpwd[67837]: password check failed for user (kali)
+Jan 13 16:53:40 kali sshd-session[67719]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:40 kali sshd-session[67719]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:40 kali sshd-session[67719]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:40 kali sshd-session[67719]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:42 kali sshd-session[67719]: Failed password for kali from ::1 port 43792 ssh2
+Jan 13 16:53:44 kali sshd-session[67719]: Connection closed by authenticating user kali ::1 port 43792 [preauth]
+Jan 13 16:53:44 kali sshd-session[67719]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:47 kali sshd-session[67872]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:53:47 kali sshd-session[67872]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:53:47 kali sshd-session[67872]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:53:47 kali sshd-session[67872]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:53:47 kali sshd-session[67872]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:53:48 kali sshd-session[67872]: Failed password for kali from ::1 port 52026 ssh2
+Jan 13 16:54:01 kali sshd-session[67872]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:54:01 kali sshd-session[67872]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:54:01 kali sshd-session[67872]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:54:01 kali sshd-session[67872]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:54:03 kali sshd-session[67872]: Failed password for kali from ::1 port 52026 ssh2
+Jan 13 16:54:06 kali sshd-session[67872]: pam_winbind(sshd:auth): getting password (0x00000388)
+Jan 13 16:54:06 kali sshd-session[67872]: pam_winbind(sshd:auth): pam_get_item returned a password
+Jan 13 16:54:06 kali sshd-session[67872]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Jan 13 16:54:06 kali sshd-session[67872]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'kali')
+Jan 13 16:54:08 kali sshd-session[67872]: Failed password for kali from ::1 port 52026 ssh2
+Jan 13 16:54:11 kali sshd-session[67872]: Connection closed by authenticating user kali ::1 port 52026 [preauth]
+Jan 13 16:54:11 kali sshd-session[67872]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1  user=kali
+Jan 13 16:54:16 kali sshd-session[68100]: Accepted password for kali from ::1 port 44534 ssh2
+Jan 13 16:54:16 kali sshd-session[68100]: pam_unix(sshd:session): session opened for user kali(uid=1000) by kali(uid=0)
